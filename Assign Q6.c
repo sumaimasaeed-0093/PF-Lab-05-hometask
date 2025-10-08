@@ -13,15 +13,14 @@ int main(){
 			printf("Setting living room temperature");
 		}
 	}
-	else{ if(room == 'K'){
+	else if(room == 'K'){
 		if(action=='L'){
-		
 		printf("Turning on bright task lighting");
 	}
+	} 
 	else if(action=='T'){
 		printf("Setting kitchen temperature");
 	}
-	}
-	}
 	return 0;
 	}
+
